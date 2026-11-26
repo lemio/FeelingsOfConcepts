@@ -177,9 +177,46 @@ for pr in projects:
         v=pr['slack_videos'][0]
         pr.update(image=v['url'], image_type='slack-video', image_source=SYW+v['post'])
 
+# ---- curated lists (scripts/import_lists.py): list membership for existing projects, plus the
+# entries that are not in the Slack data yet as `kind: "reference"` items. Their media is
+# referenced by URL (YouTube thumbnails, Visual Programming Codex images), never copied.
+import re as _re
+LSRC=json.load(open('list_sources.json')) if os.path.exists('list_sources.json') else {}
+LMATCH=json.load(open('list_matches.json')) if os.path.exists('list_matches.json') else {}
+LITEMS=json.load(open('list_items.json')) if os.path.exists('list_items.json') else []
+def _lists(ls):
+    seen, out = set(), []
+    for l in ls:
+        if (l['list'], l['section']) in seen: continue
+        seen.add((l['list'], l['section']))
+        out.append(dict(list=l['list'], name=LSRC[l['list']]['name'], url=LSRC[l['list']]['url'], section=l['section']))
+    return out
+for pr in projects:
+    pr['kind']='slack'
+    pr['lists']=_lists(LMATCH.get(pr['id'],[]))
+def _yt_thumb(u):
+    m=_re.search(r'(?:v=|youtu\.be/)([\w-]{11})', u or '')
+    return f'https://img.youtube.com/vi/{m.group(1)}/hqdefault.jpg' if m else None
+for it in LITEMS:
+    img, itype = it.get('image'), ('list-image' if it.get('image') else None)
+    if not img and _yt_thumb(it.get('video')):
+        img, itype = _yt_thumb(it['video']), 'video-thumbnail'
+    url = it.get('url') or it.get('github') or it.get('video')
+    projects.append(dict(
+        id=it['id'], kind='reference', name=it['name'], description=it.get('description') or '',
+        people=it.get('people', []), shared_by=[], url=url or None, demo_url=None,
+        video=it.get('video'), github_url=it.get('github'), image=img, image_type=itype,
+        image_source=it.get('url') if itype else None, wayback_timestamp=None,
+        wayback_url=(f"https://web.archive.org/web/2026/{url}" if url else None), wayback_video=None,
+        link_status=None, audience=it['audience'], ideas=it['ideas'], theme=I2T[it['ideas'][0]],
+        ratings=None, year=it.get('year'), first_date=None, last_date=None, comments=0,
+        posts=[], slack_videos=[], tags=it.get('tags', []), item_kind=it.get('kind'),
+        lists=_lists(it['lists'])))
+
 # people
 pp=collections.defaultdict(lambda: dict(projects=[],ideas=collections.Counter(),audience=collections.Counter()))
 for pr in projects:
+    if pr.get('kind')=='reference': continue
     for n in pr['people']:
         d=pp[n]; d['projects'].append(pr['id'])
         for i in pr['ideas']: d['ideas'][i]+=1
@@ -216,6 +253,7 @@ meta=dict(
   generated='2026-11-13',ratings=RAT,audiences=AUD,
   ideas={k:dict(label=v[0],description=v[1],theme=I2T[k]) for k,v in IDEAS.items()},
   themes=[dict(id=t[0],label=t[1],ideas=t[2]) for t in THEMES])
+meta['lists']={k:dict(name=v['name'],url=v['url']) for k,v in LSRC.items()}
 out=dict(meta=meta,projects=projects,people=people)
 json.dump(out,open(paths.DATASET,'w'),indent=1,ensure_ascii=False)
 print(len(projects),len(people),sum(1 for p in projects if p['image']),sum(1 for p in people if p['intro']))

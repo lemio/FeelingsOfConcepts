@@ -20,7 +20,7 @@ export function renderIdeas(ctx) {
     return { hub: true, id: k, v, n, r: 7 + Math.sqrt(n) * 1.6 };
   });
   const hubBy = new Map(hubs.map(h => [h.id, h]));
-  const pn = D.projects.map(p => ({ p, r: 2.6 + p.ratings.scale * 0.9 }));
+  const pn = D.projects.map(p => ({ p, r: 2.6 + (p.ratings?.scale ?? 2) * 0.9 }));
   const links = pn.flatMap(n => n.p.ideas.map((i, j) => ({ source: n, target: hubBy.get(i), w: j === 0 ? 1 : 0.55 })));
 
   // Seed hubs on a circle so the layout starts readable.

@@ -1,6 +1,6 @@
 // Scatter: any two fields on the axes; hovering/selecting a project draws lines to similar projects.
 import * as d3 from 'd3';
-import { store, col, related } from '../data.js';
+import { store, col, related, isReference } from '../data.js';
 import { state } from '../state.js';
 import { projMatch } from '../filters.js';
 import { scatterFields } from '../fields.js';
@@ -45,7 +45,9 @@ export function renderScatter(ctx) {
   g.append('text').attr('class', 'axis-title').attr('transform', `translate(16,${(H - m.b + m.t) / 2}) rotate(-90)`)
     .attr('text-anchor', 'middle').text(fy.desc);
 
-  const nodes = store.D.projects.map(p => ({ p, tx: x(fx.get(p)), ty: y(fy.get(p)), r: 4.5 }));
+  // Only Slack projects: the axes (dates, comments, posts, ratings) describe Slack activity.
+  const nodes = store.D.projects.filter(p => !isReference(p) && fx.get(p) != null && fy.get(p) != null)
+    .map(p => ({ p, tx: x(fx.get(p)), ty: y(fy.get(p)), r: 4.5 }));
   nodes.forEach(n => { n.x = n.tx + Math.random() * 4; n.y = n.ty + Math.random() * 4; });
   const byId = new Map(nodes.map(n => [n.p.id, n]));
 

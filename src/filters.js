@@ -5,7 +5,7 @@ import { state, filtersChanged } from './state.js';
 import { esc, hl } from './util.js';
 import { isLoved } from './loves.js';
 
-export const TOKEN_LABEL = { loved: '', theme: 'Theme', idea: 'Idea', aud: 'Audience', person: 'Person', text: 'Text' };
+export const TOKEN_LABEL = { loved: '', source: 'Source', list: 'List', theme: 'Theme', idea: 'Idea', aud: 'Audience', person: 'Person', text: 'Text' };
 
 export const MEDIA_OPTIONS = [
   ['', 'All media'],
@@ -32,6 +32,8 @@ function tokenMatch(p, t) {
     case 'person': return p.people.includes(t.value) || p.shared_by.includes(t.value);
     case 'text': return textHit(p, t.value.toLowerCase()) > 0;
     case 'loved': return isLoved(p.id);
+    case 'source': return (p.kind || 'slack') === t.value;
+    case 'list': return (p.lists || []).some(l => l.list === t.value);
   }
   return true;
 }
@@ -82,6 +84,8 @@ export function clearFilters() {
 
 const tokenText = t =>
   t.type === 'loved' ? '♥ Loved'
+  : t.type === 'source' ? (t.value === 'slack' ? 'Shared on Slack' : 'From curated lists')
+  : t.type === 'list' ? (store.D.meta.lists?.[t.value]?.name || t.value)
   : t.type === 'theme' ? themeLabel(t.value)
   : t.type === 'idea' ? store.M.ideas[t.value].label
   : t.type === 'aud' ? store.M.audiences[t.value]

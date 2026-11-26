@@ -31,6 +31,12 @@ export function initData(D) {
 /** CSS colour for a theme id (categorical palette slot). */
 export const col = id => `var(--s${store.TI[id] + 1})`;
 
+/** Year shown for a project: first Slack post, or the year given by a curated list. */
+export const projYear = p => (p.first_date ? p.first_date.slice(0, 4) : p.year ? String(p.year) : '');
+
+/** A Slack project (shared in #share-your-work) or a reference from a curated list. */
+export const isReference = p => p.kind === 'reference';
+
 /** Label for a theme id. */
 export const themeLabel = id => store.themes[store.TI[id]].label;
 

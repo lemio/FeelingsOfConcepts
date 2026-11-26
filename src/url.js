@@ -11,7 +11,7 @@ import { state } from './state.js';
 export const VIEWS = ['ideas', 'people', 'ratings', 'cards', 'list'];
 const VIEW_ALIASES = { scatter: 'ratings', table: 'list' };
 const VIEW_NAMES = { ratings: 'scatter', list: 'table' };
-const TOKEN_PARAMS = ['theme', 'idea', 'aud', 'person', 'text'];
+const TOKEN_PARAMS = ['source', 'list', 'theme', 'idea', 'aud', 'person', 'text'];
 
 /** Read the URL into state. Returns the item to select: {project} | {person} | null. */
 export function readUrl() {
@@ -20,7 +20,7 @@ export function readUrl() {
   for (const type of TOKEN_PARAMS) for (const value of q.getAll(type)) if (value) tokens.push({ type, value });
   if (q.has('loved')) tokens.push({ type: 'loved', value: 'yes' });
   for (const v of q.getAll('q')) { // legacy ?q=type:value
-    const m = v.match(/^(loved|theme|idea|aud|person|text):(.+)$/);
+    const m = v.match(/^(loved|source|list|theme|idea|aud|person|text):(.+)$/);
     tokens.push(m ? { type: m[1], value: m[2] } : { type: 'text', value: v });
   }
   state.tokens = tokens;

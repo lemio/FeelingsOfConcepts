@@ -1,0 +1,212 @@
+{
+ "lamdu": [
+  {
+   "list": "catalog",
+   "section": ""
+  },
+  {
+   "list": "mind-bicycles",
+   "section": "Semantic Editors"
+  },
+  {
+   "list": "foc-sheet",
+   "section": ""
+  }
+ ],
+ "mech": [
+  {
+   "list": "mind-bicycles",
+   "section": "Datalog Inspired Environments"
+  },
+  {
+   "list": "foc-sheet",
+   "section": ""
+  }
+ ],
+ "dacein": [
+  {
+   "list": "mind-bicycles",
+   "section": "Direct Manipulation Graphics Editors"
+  }
+ ],
+ "darklang": [
+  {
+   "list": "mind-bicycles",
+   "section": "Other"
+  },
+  {
+   "list": "foc-sheet",
+   "section": ""
+  }
+ ],
+ "flowsheets": [
+  {
+   "list": "mind-bicycles",
+   "section": "Spreadsheets"
+  }
+ ],
+ "enso": [
+  {
+   "list": "mind-bicycles",
+   "section": "Visual Programming with Nodes"
+  },
+  {
+   "list": "foc-sheet",
+   "section": ""
+  }
+ ],
+ "pane": [
+  {
+   "list": "mind-bicycles",
+   "section": "Visual Programming with Nodes"
+  },
+  {
+   "list": "vp-codex",
+   "section": "Implementations"
+  }
+ ],
+ "vlojure": [
+  {
+   "list": "mind-bicycles",
+   "section": "Visual Programming with Nodes"
+  }
+ ],
+ "something-new": [
+  {
+   "list": "mind-bicycles",
+   "section": "Other lists with links"
+  },
+  {
+   "list": "vp-codex",
+   "section": "Communities"
+  }
+ ],
+ "vp-codex": [
+  {
+   "list": "mind-bicycles",
+   "section": "Other lists with links"
+  }
+ ],
+ "cranq": [
+  {
+   "list": "foc-sheet",
+   "section": ""
+  }
+ ],
+ "yazz": [
+  {
+   "list": "foc-sheet",
+   "section": ""
+  }
+ ],
+ "instadeq": [
+  {
+   "list": "foc-sheet",
+   "section": ""
+  }
+ ],
+ "glance": [
+  {
+   "list": "foc-sheet",
+   "section": ""
+  },
+  {
+   "list": "vp-codex",
+   "section": "Implementations"
+  }
+ ],
+ "wasp": [
+  {
+   "list": "foc-sheet",
+   "section": ""
+  }
+ ],
+ "lobster": [
+  {
+   "list": "foc-sheet",
+   "section": ""
+  }
+ ],
+ "tree-notation": [
+  {
+   "list": "foc-sheet",
+   "section": ""
+  }
+ ],
+ "hest": [
+  {
+   "list": "foc-sheet",
+   "section": ""
+  },
+  {
+   "list": "vp-codex",
+   "section": "Implementations"
+  }
+ ],
+ "snap-love": [
+  {
+   "list": "foc-sheet",
+   "section": ""
+  }
+ ],
+ "beads": [
+  {
+   "list": "foc-sheet",
+   "section": ""
+  }
+ ],
+ "maraca": [
+  {
+   "list": "foc-sheet",
+   "section": ""
+  }
+ ],
+ "leibniz": [
+  {
+   "list": "foc-sheet",
+   "section": ""
+  }
+ ],
+ "unit": [
+  {
+   "list": "foc-sheet",
+   "section": ""
+  }
+ ],
+ "mu": [
+  {
+   "list": "foc-sheet",
+   "section": ""
+  }
+ ],
+ "teliva": [
+  {
+   "list": "foc-sheet",
+   "section": ""
+  }
+ ],
+ "meemoo": [
+  {
+   "list": "vp-codex",
+   "section": "Implementations"
+  }
+ ],
+ "nodes": [
+  {
+   "list": "vp-codex",
+   "section": "Implementations"
+  }
+ ],
+ "foc-podcast": [
+  {
+   "list": "vp-codex",
+   "section": "Communities"
+  }
+ ],
+ "mind-bicycles": [
+  {
+   "list": "vp-codex",
+   "section": "Communities"
+  }
+ ]
+}

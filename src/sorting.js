@@ -1,6 +1,6 @@
 // Shared ordering for the Cards and Table views (state.sort).
 import * as d3 from 'd3';
-import { store, projThemes } from './data.js';
+import { store, projThemes, projYear } from './data.js';
 import { state } from './state.js';
 import { textRank } from './filters.js';
 import { isLoved } from './loves.js';
@@ -10,8 +10,8 @@ import { syncUrl } from './url.js';
 export const SORTS = {
   relevance: ['Relevance', null, true],
   comments: ['Comments', p => p.comments, true],
-  first_date: ['First shared', p => p.first_date, true],
-  last_date: ['Last shared', p => p.last_date, true],
+  first_date: ['First shared', p => p.first_date || projYear(p), true],
+  last_date: ['Last shared', p => p.last_date || projYear(p), true],
   posts: ['Posts', p => p.posts.length, true],
   name: ['Project', p => p.name.toLowerCase(), false],
   people: ['People', p => p.people.join(', ').toLowerCase(), false],
@@ -24,7 +24,7 @@ export const SORTS = {
 export function compareProjects(a, b) {
   const { key, dir } = state.sort;
   if (key === 'relevance' || !SORTS[key]) {
-    return textRank(b) - textRank(a) || b.comments - a.comments || d3.descending(a.first_date, b.first_date);
+    return textRank(b) - textRank(a) || b.comments - a.comments || d3.descending(a.first_date || projYear(a), b.first_date || projYear(b));
   }
   const v = SORTS[key][1];
   return d3.ascending(v(a), v(b)) * dir || d3.ascending(a.name.toLowerCase(), b.name.toLowerCase());

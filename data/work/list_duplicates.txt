@@ -1,0 +1,69 @@
+403 entries read from 6 lists
+367 unique after merging list duplicates; 29 match existing projects; 336 new items
+list duplicate: "Smalltalk" (classic-ux) = "Smalltalk" (catalog)
+list duplicate: "Code Bubbles" (mind-bicycles) = "Code Bubbles" (mind-bicycles)
+list duplicate: "Envision" (mind-bicycles) = "Envision" (mind-bicycles)
+list duplicate: "Hazel" (mind-bicycles) = "Hazel" (catalog)
+list duplicate: "Isomorf" (mind-bicycles) = "Isomorf" (catalog)
+list duplicate: "Lamdu" (mind-bicycles) = "Lamdu" (catalog)
+list duplicate: "Enso" (foc-sheet) = "Enso" (mind-bicycles)
+list duplicate: "DynamicLand" (foc-sheet) = "Dynamicland" (mind-bicycles)
+list duplicate: "Unison" (foc-sheet) = "Unison" (mind-bicycles)
+list duplicate: "Lamdu" (foc-sheet) = "Lamdu" (catalog, mind-bicycles)
+list duplicate: "Apparatus" (vp-codex) = "Apparatus" (mind-bicycles)
+list duplicate: "Bespoke Synth" (vp-codex) = "BespokeSynth" (mind-bicycles)
+list duplicate: "Bubble" (vp-codex) = "Bubble" (catalog)
+list duplicate: "Charticulator" (vp-codex) = "Charticulator" (mind-bicycles)
+list duplicate: "CodeFlow" (vp-codex) = "Codeflow" (catalog)
+list duplicate: "Dynamicland" (vp-codex) = "Dynamicland" (mind-bicycles, foc-sheet)
+list duplicate: "Fizzygum" (vp-codex) = "Fizzygum" (mind-bicycles)
+list duplicate: "Glance" (vp-codex) = "Glance" (foc-sheet)
+list duplicate: "Hest" (vp-codex) = "Hest" (foc-sheet)
+list duplicate: "Interstate" (vp-codex) = "InterState" (mind-bicycles)
+list duplicate: "Lobe" (vp-codex) = "Lobe" (mind-bicycles)
+list duplicate: "Luna" (vp-codex) = "Luna" (catalog)
+list duplicate: "NoFlo" (vp-codex) = "NoFlo" (mind-bicycles)
+list duplicate: "ORCΛ" (vp-codex) = "Orca" (mind-bicycles)
+list duplicate: "PANE" (vp-codex) = "Pane" (mind-bicycles)
+list duplicate: "Parabola" (vp-codex) = "Parabola" (catalog)
+list duplicate: "Recursive Drawing" (vp-codex) = "Recursive Drawing" (mind-bicycles)
+list duplicate: "Rete" (vp-codex) = "rete.js" (mind-bicycles)
+list duplicate: "Skov" (vp-codex) = "Skov" (mind-bicycles)
+list duplicate: "Vogo" (vp-codex) = "Vogo" (mind-bicycles)
+list duplicate: "Zells" (vp-codex) = "Zells" (mind-bicycles)
+list duplicate: "Gallery of Programmer Interfaces" (vp-codex) = "Gallery of Programmer Interfaces" (mind-bicycles)
+list duplicate: "Node-Based & Visual Programming Interfaces" (vp-codex) = "Node-based & visual programming interfaces" (mind-bicycles)
+list duplicate: "Visual Programming Languages — Snapshots" (vp-codex) = "Visual Programming Languages - Snapshots" (mind-bicycles)
+list duplicate: "Glance — Related Work" (vp-codex) = "Glance's Related Work" (mind-bicycles)
+list duplicate: "SomethingNew" (vp-codex) = "SomethingNew" (mind-bicycles)
+already in dataset: "Lamdu" (catalog, mind-bicycles, foc-sheet) -> lamdu
+already in dataset: "Mech lang" (mind-bicycles) -> mech
+already in dataset: "Dacein" (mind-bicycles) -> dacein
+already in dataset: "Darklang" (mind-bicycles) -> darklang
+already in dataset: "Flowsheets" (mind-bicycles) -> flowsheets
+already in dataset: "Enso" (mind-bicycles, foc-sheet) -> enso
+already in dataset: "Pane" (mind-bicycles, vp-codex) -> pane
+already in dataset: "Vlojure" (mind-bicycles) -> vlojure
+already in dataset: "SomethingNew" (mind-bicycles, vp-codex) -> something-new
+already in dataset: "Visual Programming Codex" (mind-bicycles) -> vp-codex
+already in dataset: "Cranq" (foc-sheet) -> cranq
+already in dataset: "Yazz" (foc-sheet) -> yazz
+already in dataset: "Instadeq" (foc-sheet) -> instadeq
+already in dataset: "Glance" (foc-sheet, vp-codex) -> glance
+already in dataset: "Wasp" (foc-sheet) -> wasp
+already in dataset: "Lobster" (foc-sheet) -> lobster
+already in dataset: "Tree Notation" (foc-sheet) -> tree-notation
+already in dataset: "Hest" (foc-sheet, vp-codex) -> hest
+already in dataset: "Freewheeling Apps" (foc-sheet) -> snap-love
+already in dataset: "Beads" (foc-sheet) -> beads
+already in dataset: "Maraca" (foc-sheet) -> maraca
+already in dataset: "Dark" (foc-sheet) -> darklang
+already in dataset: "Mech" (foc-sheet) -> mech
+already in dataset: "Leibniz" (foc-sheet) -> leibniz
+already in dataset: "Unit" (foc-sheet) -> unit
+already in dataset: "Mu" (foc-sheet) -> mu
+already in dataset: "Teliva" (foc-sheet) -> teliva
+already in dataset: "Meemoo" (vp-codex) -> meemoo
+already in dataset: "Nodes" (vp-codex) -> nodes
+already in dataset: "Future of Coding" (vp-codex) -> foc-podcast
+already in dataset: "Mind Bicycles" (vp-codex) -> mind-bicycles

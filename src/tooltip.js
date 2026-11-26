@@ -1,5 +1,5 @@
 import * as d3 from 'd3';
-import { store } from './data.js';
+import { store, projYear } from './data.js';
 import { esc, projectVisual } from './util.js';
 
 const tip = () => d3.select('#tip');
@@ -21,7 +21,7 @@ export const hideTip = () => tip().style('display', 'none');
 
 export const projTip = p =>
   `${projectVisual(p)}<b>${esc(p.name)}</b>` +
-  `<div class="d">${esc(p.description)}</div><div class="m">${esc(p.people.join(', '))} · ${p.first_date.slice(0, 4)}</div>`;
+  `<div class="d">${esc(p.description)}</div><div class="m">${esc([p.people.slice(0, 3).join(', '), projYear(p)].filter(Boolean).join(' · '))}</div>`;
 
 export const personTip = pe => {
   const names = pe.projects.slice(0, 4).map(i => store.projById.get(i).name).join(', ');

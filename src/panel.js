@@ -1,6 +1,6 @@
 // Side panel: project and person details.
 import * as d3 from 'd3';
-import { store, col, themeLabel, related } from './data.js';
+import { store, col, themeLabel, related, projYear, isReference } from './data.js';
 import { state } from './state.js';
 import { addToken, textQueries } from './filters.js';
 import { esc, reEsc, extLink, asset, projectVisual } from './util.js';
@@ -30,8 +30,10 @@ function avatar(pe, size) {
     : '<span class="ph"></span>';
 }
 
-const personRow = (n, extra = '') =>
-  `<div class="person" data-person="${esc(n)}">${avatar(store.personBy.get(n))}` +
+const personRow = (n, extra = '') => !store.personBy.has(n)
+  // not a community member (e.g. an author named by a curated list): plain name, not a link
+  ? `<div class="person static"><span class="ph"></span><div><div>${esc(n)}</div>${extra ? `<div class="meta">${extra}</div>` : ''}</div></div>`
+  : `<div class="person" data-person="${esc(n)}">${avatar(store.personBy.get(n))}` +
   `<div><div>${esc(n)}</div>${extra ? `<div class="meta">${extra}</div>` : ''}</div></div>`;
 
 /** Highlight search terms inside HTML text nodes (never inside tags). */
@@ -109,13 +111,20 @@ function slackPost(x, i) {
   </div>`;
 }
 
+/** Curated lists this project appears in (and the section it is filed under). */
+function listedIn(p) {
+  if (!p.lists?.length) return '';
+  const rows = p.lists.map(l => `<div class="post">${extLink(l.url, esc(l.name))}${l.section ? ` · ${esc(l.section)}` : ''}</div>`).join('');
+  return `<h3>${isReference(p) ? 'Listed in' : 'Also listed in'}</h3>${rows}`;
+}
+
 function projectLinks(p) {
   const L = [];
   if (p.url) L.push(extLink(p.url, 'Open project'));
   if (p.demo_url && p.demo_url !== p.url) L.push(extLink(p.demo_url, 'Try demo'));
   if (p.video && p.video !== p.url) L.push(extLink(p.video, 'Watch video'));
   if (p.github_url && p.github_url !== p.url) L.push(extLink(p.github_url, 'GitHub'));
-  if (p.wayback_url) L.push(extLink(p.wayback_url, `Archived version (${p.first_date.slice(0, 4)})`, 'sub'));
+  if (p.wayback_url) L.push(extLink(p.wayback_url, `Archived version${projYear(p) ? ` (${projYear(p)})` : ''}`, 'sub'));
   if (p.wayback_video) L.push(extLink(p.wayback_video, 'Archived video page', 'sub'));
   return `<div class="links">${L.join('')}</div>`;
 }
@@ -135,16 +144,18 @@ export function selectProject(p) {
     ${p.link_status === 'domain-taken-over' ? `<div class="warn">The original domain has been taken over by an unrelated site, so the live link was removed. The archived version shows it as it was.</div>` : ''}
     ${projectLinks(p)}
     ${slackVideos(p)}
-    <h3>What was posted on Slack (${p.posts.length})</h3>
-    ${p.posts.map(slackPost).join('')}
+    ${isReference(p)
+      ? `<p class="meta">${esc([p.item_kind && p.item_kind !== 'project' ? p.item_kind : 'Not shared in #share-your-work', p.year].filter(Boolean).join(' · '))}</p>`
+      : `<h3>What was posted on Slack (${p.posts.length})</h3>${p.posts.map(slackPost).join('')}`}
+    ${listedIn(p)}
     <h3>Ideas</h3><div class="tags">${p.ideas.map(ideaTag).join('')}</div>
     <h3>Audience / context</h3><div class="tags">${p.audience.map(audTag).join('')}</div>
-    <h3>Ratings</h3>${Object.keys(store.M.ratings).map(k =>
+    ${!p.ratings ? '' : `<h3>Ratings</h3>` + Object.keys(store.M.ratings).map(k =>
       `<div class="rating" title="${esc(store.M.ratings[k])}"><span>${k}</span><span class="bar"><i style="width:${p.ratings[k] * 20}%"></i></span><b>${p.ratings[k]}</b></div>`).join('')}
-    <h3>People</h3>${p.people.map(n => personRow(n)).join('')}
+    ${p.people.length ? `<h3>People</h3>${p.people.map(n => personRow(n)).join('')}` : ''}
     ${p.shared_by.length ? `<div class="meta">Shared/discussed by ${esc(p.shared_by.join(', '))}</div>` : ''}
     <h3>Similar projects</h3>${related(p).map(r =>
-      `<div class="post"><span class="proj-link" data-proj="${r.p.id}">${esc(r.p.name)}</span> — ${esc(r.p.people.join(', '))}<br>` +
+      `<div class="post"><span class="proj-link" data-proj="${r.p.id}">${esc(r.p.name)}</span> — ${esc(r.p.people.slice(0, 3).join(', ') || r.p.lists?.[0]?.name || '')}<br>` +
       `${r.ppl.length ? 'same people · ' : ''}${esc(r.shared.map(i => store.M.ideas[i].label).join(', '))}</div>`).join('') || '<p class="empty">None found.</p>'}`);
   wireExpanders();
   wire();
@@ -167,7 +178,7 @@ export function selectPerson(n) {
     <h3>Ideas they work on</h3><div class="tags">${Object.keys(pe.ideas).map(ideaTag).join('')}</div>
     <h3>Projects (${pe.projects.length})</h3>${pe.projects.map(id => {
       const p = store.projById.get(id);
-      return `<div class="post"><span class="proj-link" data-proj="${id}">${esc(p.name)}</span> · ${p.first_date.slice(0, 4)}<br>${esc(p.description)}</div>`;
+      return `<div class="post"><span class="proj-link" data-proj="${id}">${esc(p.name)}</span> · ${projYear(p)}<br>${esc(p.description)}</div>`;
     }).join('')}
     <h3>People working on similar ideas</h3>${pe.similar.map(s =>
       personRow(s.name, `${Math.round(s.score * 100)}% match · ${s.shared_ideas.map(i => store.M.ideas[i].label).join(', ')}`)).join('') || '<p class="empty">None found.</p>'}`);

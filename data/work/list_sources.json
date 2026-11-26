@@ -1,0 +1,26 @@
+{
+ "catalog": {
+  "name": "Whole Code Catalog",
+  "url": "https://feelingof.com/catalog/"
+ },
+ "classic-ux": {
+  "name": "Classic HCI demos",
+  "url": "https://jackrusher.com/classic-ux/"
+ },
+ "pwl-edu": {
+  "name": "Papers We Love: Education",
+  "url": "https://github.com/papers-we-love/edu"
+ },
+ "vp-codex": {
+  "name": "Visual Programming Codex",
+  "url": "https://github.com/ivyreese/visual-programming-codex"
+ },
+ "mind-bicycles": {
+  "name": "Mind Bicycles",
+  "url": "https://github.com/pel-daniel/mind-bicycles"
+ },
+ "foc-sheet": {
+  "name": "FoC member projects sheet",
+  "url": "https://docs.google.com/spreadsheets/d/12sTu7RT-s_QlAupY1v-3DfI1Mm9NEX5YMWWTDAKHLfc/edit?gid=0#gid=0"
+ }
+}

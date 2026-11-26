@@ -29,7 +29,7 @@ channel at the time of saving). Nothing after that is included.
 
 | | |
 |---|---|
-| Projects | 507 (from ~1,400 non-trivial posts) |
+| Projects | 507 shared on Slack (from ~1,400 non-trivial posts) + 336 from curated lists |
 | People | 330, of whom 219 have an #introduce-yourself post |
 | Projects with an image | 422 |
 | Projects with a GitHub link | 142 |
@@ -170,6 +170,36 @@ people    name, avatar, intro { uuid, date, archive, text },
    - Every project with a link also gets a `wayback_url` pinned to the date it was
      first shared.
 
+## Curated lists (reference items)
+
+Besides the 507 projects shared in #share-your-work, the map includes **336 reference items**
+from community-curated lists: projects, talks, papers and demos that were never posted in the
+channel. They have `kind: "reference"`, no Slack posts or ratings, and a `lists` field that says
+where they come from. Slack projects that also appear on a list get the same `lists` field.
+
+| List | Entries | |
+|---|---|---|
+| [Whole Code Catalog](https://feelingof.com/catalog/) (Steve Krouse) | 23 | reviews |
+| [Classic HCI demos](https://jackrusher.com/classic-ux/) (Jack Rusher) | 111 | demo videos 1983–2002 |
+| [Papers We Love: Education](https://github.com/papers-we-love/edu) | 8 | papers discussed |
+| [Visual Programming Codex](https://github.com/ivyreese/visual-programming-codex) (Ivy Reese) | 141 | implementations, reflections, galleries, communities |
+| [Mind Bicycles](https://github.com/pel-daniel/mind-bicycles) (Daniel Garcia) | 79 | projects by category |
+| [FoC member projects sheet](https://docs.google.com/spreadsheets/d/12sTu7RT-s_QlAupY1v-3DfI1Mm9NEX5YMWWTDAKHLfc/edit?gid=0#gid=0) | 41 | member projects |
+
+The 403 entries contain 36 cross-list duplicates (e.g. Lamdu is on three lists) and 29 projects
+that are already in the Slack data. These are merged instead of added twice; the full report is
+in `data/work/list_duplicates.txt`. Matching is rule-based: same project link or repository,
+same name, or a small hand-checked alias list (`SAME_AS` in `scripts/import_lists.py`).
+Ideas are assigned with keyword rules from each list's own sections and tags, so they are rougher
+than those of the Slack projects. The Scatter view only shows Slack projects, because its axes
+describe Slack activity.
+
+The [Future of Coding Curius library](https://curius.app/join/future-of-coding) is not included:
+its links are only visible to members.
+
+Filter on them with **Sources** / **Lists** in the search suggestions, or `?source=reference`,
+`?list=vp-codex` in the URL.
+
 ## Data pipeline
 
 All scripts live in `scripts/` and read and write `data/work/` (set up by
@@ -188,6 +218,7 @@ exactly.
 | 7. Screenshots | `tr '\t' '\n' < data/work/shots.tsv \| xargs -n2 -P6 scripts/screenshot.sh` then `scripts/convert_shots.sh` | → `public/images/shots/` |
 | 7b. Slack uploads | `python3 scripts/slack_files.py` then `python3 scripts/check_remote_media.py` | search.futureofcoding.org history → `slack_files.json`, `remote_media_status.json` |
 | 7c. Slack videos | `python3 scripts/slack_videos.py` (no network: reads the cached history) | `slack_history/` → `slack_videos.json` |
+| 7d. Curated lists | `python3 scripts/import_lists.py` (reads the saved copies in `data/work/lists/`) | → `list_items.json`, `list_matches.json`, `list_duplicates.txt` |
 | 8. **Build dataset** | `npm run data` (= `python3 scripts/build_dataset.py`) | everything above → `public/data/projects.json`, avatars |
 
 The hand-curated inputs are:

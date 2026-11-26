@@ -25,6 +25,10 @@ function suggestions(q) {
   if (lovedCount() && (!ql || /^(lov|fav|♥|❤|heart|like|star)/.test(ql) || 'loved'.includes(ql)))
     push('Yours', [withCount({ label: '♥ Loved projects', token: lovedToken })].filter(o => o.n), 1);
   if (ql) push('Search text', [withCount({ label: `“${q.trim()}” in titles, then post text`, token: { type: 'text', value: q.trim() } })], 1);
+  push('Sources', [['slack', 'Shared on Slack (#share-your-work)'], ['reference', 'From curated lists']]
+    .filter(([, l]) => has(l) || has('source')).map(([v, l]) => withCount({ label: l, token: { type: 'source', value: v } })).filter(o => o.n), 2);
+  push('Lists', Object.entries(M.lists || {}).filter(([, l]) => has(l.name) || has('list'))
+    .map(([k, l]) => withCount({ label: l.name, token: { type: 'list', value: k } })).filter(o => o.n), ql ? 6 : 6);
   push('Themes', themes.filter(t => has(t.label))
     .map(t => withCount({ label: t.label, dot: col(t.id), token: { type: 'theme', value: t.id } })).filter(o => o.n), 8);
   push('Ideas', Object.entries(M.ideas).filter(([, v]) => has(v.label) || has(v.description))
