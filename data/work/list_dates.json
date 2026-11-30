@@ -1,0 +1,1354 @@
+{
+ "list-wolfram-language": {
+  "list_added": "2019-09-09"
+ },
+ "list-eve": {
+  "list_added": "2019-09-09"
+ },
+ "list-glitch": {
+  "list_added": "2019-09-09"
+ },
+ "list-observable": {
+  "list_added": "2019-09-09"
+ },
+ "list-bubble": {
+  "list_added": "2019-06-12"
+ },
+ "list-coda": {
+  "list_added": "2019-09-09"
+ },
+ "list-webflow": {
+  "list_added": "2019-09-09"
+ },
+ "list-mbeddr": {
+  "list_added": "2019-09-09"
+ },
+ "list-retool": {
+  "list_added": "2019-09-09"
+ },
+ "list-hazel": {
+  "list_added": "2019-01-25",
+  "repo_created": "2017-01-27",
+  "repo_pushed": "2026-11-30",
+  "year": 2017,
+  "year_source": "GitHub repository created"
+ },
+ "list-zeit": {
+  "list_added": "2019-09-09"
+ },
+ "list-smalltalk": {
+  "list_added": "2019-09-09",
+  "year": 1983,
+  "year_source": "video year"
+ },
+ "list-twilio-studio": {
+  "list_added": "2019-09-09"
+ },
+ "list-luna": {
+  "list_added": "2019-06-15"
+ },
+ "list-zapier": {
+  "list_added": "2019-09-09"
+ },
+ "list-parabola": {
+  "list_added": "2019-06-12"
+ },
+ "list-isomorf": {
+  "list_added": "2019-01-26"
+ },
+ "list-origami-studio": {
+  "list_added": "2019-09-09"
+ },
+ "list-codeflow": {
+  "list_added": "2019-09-09"
+ },
+ "list-replit": {
+  "list_added": "2019-09-09"
+ },
+ "list-spreadsheets": {
+  "list_added": "2019-09-09"
+ },
+ "list-hypercard": {
+  "list_added": "2019-09-09"
+ },
+ "list-blit": {
+  "year": 1983,
+  "year_source": "video year"
+ },
+ "list-put-that-there": {
+  "year": 1983,
+  "year_source": "video year"
+ },
+ "list-video-games-by-example": {
+  "year": 1983,
+  "year_source": "video year"
+ },
+ "list-menulay-a-system-for-rapidly-sketching-p": {
+  "year": 1983,
+  "year_source": "video year"
+ },
+ "list-the-office-of-the-professional": {
+  "year": 1983,
+  "year_source": "video year"
+ },
+ "list-programming-by-example": {
+  "year": 1985,
+  "year_source": "video year"
+ },
+ "list-a-multi-touch-three-dimensional-touch-ta": {
+  "year": 1985,
+  "year_source": "video year"
+ },
+ "list-percent-done-indicator": {
+  "year": 1985,
+  "year_source": "video year"
+ },
+ "list-the-user-interface-of-sapphire": {
+  "year": 1985,
+  "year_source": "video year"
+ },
+ "list-zstep": {
+  "year": 1985,
+  "year_source": "video year"
+ },
+ "list-boxer-applications-of-a-personal-computi": {
+  "year": 1985,
+  "year_source": "video year"
+ },
+ "list-juno": {
+  "year": 1985,
+  "year_source": "video year"
+ },
+ "list-snap-dragging-and-the-gargoyle-illustrat": {
+  "year": 1987,
+  "year_source": "video year"
+ },
+ "list-sassafras": {
+  "year": 1987,
+  "year_source": "video year"
+ },
+ "list-data-analysis-networks-in-dinde": {
+  "year": 1987,
+  "year_source": "video year"
+ },
+ "list-the-information-lens": {
+  "year": 1987,
+  "year_source": "video year"
+ },
+ "list-leap-technology": {
+  "year": 1987,
+  "year_source": "video year"
+ },
+ "list-semnet-2-1": {
+  "year": 1987,
+  "year_source": "video year"
+ },
+ "list-dataglove-a-hand-gesture-interface-devic": {
+  "year": 1987,
+  "year_source": "video year"
+ },
+ "list-the-alternate-reality-kit": {
+  "year": 1987,
+  "year_source": "video year"
+ },
+ "list-visible-language-workshop": {
+  "year": 1987,
+  "year_source": "video year"
+ },
+ "list-conversational-desktop": {
+  "year": 1987,
+  "year_source": "video year"
+ },
+ "list-set-operations-on-polyhedra-using-binary": {
+  "year": 1987,
+  "year_source": "video year"
+ },
+ "list-telepresence-in-dataspace": {
+  "year": 1987,
+  "year_source": "video year"
+ },
+ "list-doing-with-images-makes-symbols": {
+  "year": 1987,
+  "year_source": "video year"
+ },
+ "list-action": {
+  "year": 1988,
+  "year_source": "video year"
+ },
+ "list-visualizing-the-execution-of-prolog-prog": {
+  "year": 1988,
+  "year_source": "video year"
+ },
+ "list-viewpoint-toward-a-computer-for-visual-t": {
+  "year": 1988,
+  "year_source": "video year"
+ },
+ "list-experiments-in-computer-support-for-team": {
+  "year": 1988,
+  "year_source": "video year"
+ },
+ "list-creating-user-interfaces-by-demonstratio": {
+  "year": 1988,
+  "year_source": "video year"
+ },
+ "list-16-000-miles-on-a-bicycle": {
+  "year": 1989,
+  "year_source": "video year"
+ },
+ "list-scripted-documents": {
+  "year": 1989,
+  "year_source": "video year"
+ },
+ "list-human-interface-toolset": {
+  "year": 1989,
+  "year_source": "video year"
+ },
+ "list-the-paper-like-interface": {
+  "year": 1989,
+  "year_source": "video year"
+ },
+ "list-a-navigator-for-unix": {
+  "year": 1989,
+  "year_source": "video year"
+ },
+ "list-gargoyle-3d-snap-dragging-in-3d": {
+  "year": 1989,
+  "year_source": "video year"
+ },
+ "list-matchtool-interactive-graphical-search-a": {
+  "year": 1989,
+  "year_source": "video year"
+ },
+ "list-an-overview-of-the-andrew-system": {
+  "year": 1989,
+  "year_source": "video year"
+ },
+ "list-three-dimensional-interfaces-in-shared-e": {
+  "year": 1990,
+  "year_source": "video year"
+ },
+ "list-3-draw-a-tool-for-the-conceptual-design-": {
+  "year": 1990,
+  "year_source": "video year"
+ },
+ "list-formsvbt-a-two-view-approach-to-construc": {
+  "year": 1990,
+  "year_source": "video year"
+ },
+ "list-metamouse-end-user-programming-by-demons": {
+  "year": 1990,
+  "year_source": "video year"
+ },
+ "list-documents-as-user-interfaces": {
+  "year": 1991,
+  "year_source": "video year"
+ },
+ "list-genie-developing-and-assessing-state-of-": {
+  "year": 1991,
+  "year_source": "video year"
+ },
+ "list-rapid-controlled-movement-through-virtua": {
+  "year": 1991,
+  "year_source": "video year"
+ },
+ "list-janus-basic-concepts-and-sample-run": {
+  "year": 1991,
+  "year_source": "video year"
+ },
+ "list-editable-graphical-histories": {
+  "year": 1991,
+  "year_source": "video year"
+ },
+ "list-a-hypersimulation-based-learning-environ": {
+  "year": 1991,
+  "year_source": "video year"
+ },
+ "list-eager-programming-repetitive-tasks-by-ex": {
+  "year": 1991,
+  "year_source": "video year"
+ },
+ "list-project-athena": {
+  "year": 1991,
+  "year_source": "video year"
+ },
+ "list-multi-modal-natural-dialogue": {
+  "year": 1992,
+  "year_source": "video year"
+ },
+ "list-briar-a-constraint-based-drawing-program": {
+  "year": 1992,
+  "year_source": "video year"
+ },
+ "list-mmm-the-multi-device-multi-user-multi-ed": {
+  "year": 1992,
+  "year_source": "video year"
+ },
+ "list-combining-gestures-and-direct-manipulati": {
+  "year": 1992,
+  "year_source": "video year"
+ },
+ "list-high-interaction-data-visualization-usin": {
+  "year": 1993,
+  "year_source": "video year"
+ },
+ "list-inferring-graphical-constraints-with-roc": {
+  "year": 1993,
+  "year_source": "video year"
+ },
+ "list-argos-a-display-system-for-augmenting-re": {
+  "year": 1993,
+  "year_source": "video year"
+ },
+ "list-graphical-editing-by-example": {
+  "year": 1993,
+  "year_source": "video year"
+ },
+ "list-multimedia-documents-as-user-interfaces": {
+  "year": 1993,
+  "year_source": "video year"
+ },
+ "list-pa3d": {
+  "year": 1993,
+  "year_source": "video year"
+ },
+ "list-wacom-tangible-drawing": {
+  "year": 1993,
+  "year_source": "video year"
+ },
+ "list-sasse-the-collaborative-editor": {
+  "year": 1994,
+  "year_source": "video year"
+ },
+ "list-the-garnet-user-interface-development-en": {
+  "year": 1994,
+  "year_source": "video year"
+ },
+ "list-the-attribute-explorer": {
+  "year": 1994,
+  "year_source": "video year"
+ },
+ "list-the-chameleon-spatially-aware-palmtop-co": {
+  "year": 1994,
+  "year_source": "video year"
+ },
+ "list-iconic-speech-and-depictive-gestures-at-": {
+  "year": 1994,
+  "year_source": "video year"
+ },
+ "list-interactive-video-actors": {
+  "year": 1994,
+  "year_source": "video year"
+ },
+ "list-toolglass-and-magic-lenses-the-see-throu": {
+  "year": 1994,
+  "year_source": "video year"
+ },
+ "list-creating-charts-by-demonstration": {
+  "year": 1994,
+  "year_source": "video year"
+ },
+ "list-the-tablet-newspaper-a-vision-for-the-fu": {
+  "year": 1995,
+  "year_source": "video year"
+ },
+ "list-tactile-based-direct-manipulation-in-gui": {
+  "year": 1995,
+  "year_source": "video year"
+ },
+ "list-exploring-large-tables-with-the-table-le": {
+  "year": 1995,
+  "year_source": "video year"
+ },
+ "list-building-a-distributed-application-using": {
+  "year": 1995,
+  "year_source": "video year"
+ },
+ "list-ariel-augmenting-paper-engineering-drawi": {
+  "year": 1995,
+  "year_source": "video year"
+ },
+ "list-a-taxonomy-of-see-through-tools": {
+  "year": 1995,
+  "year_source": "video year"
+ },
+ "list-wearable-computing-remembrance-agent-and": {
+  "year": 1996,
+  "year_source": "video year"
+ },
+ "list-silk-sketching-interfaces-like-krazy": {
+  "year": 1996,
+  "year_source": "video year"
+ },
+ "list-the-deckscape-web-browser": {
+  "year": 1996,
+  "year_source": "video year"
+ },
+ "list-lifestreams-an-alternative-to-the-deskto": {
+  "year": 1996,
+  "year_source": "video year"
+ },
+ "list-visualizing-information-retrieval-result": {
+  "year": 1996,
+  "year_source": "video year"
+ },
+ "list-pad": {
+  "year": 1996,
+  "year_source": "video year"
+ },
+ "list-the-amulet-user-interface-development-en": {
+  "year": 1997,
+  "year_source": "video year"
+ },
+ "list-a-gui-paradigm-using-tablets-two-hands-a": {
+  "year": 1997,
+  "year_source": "video year"
+ },
+ "list-distributed-applets": {
+  "year": 1997,
+  "year_source": "video year"
+ },
+ "list-webcard-email-news-www": {
+  "year": 1997,
+  "year_source": "video year"
+ },
+ "list-triangles-tangible-interface-for-manipul": {
+  "year": 1998,
+  "year_source": "video year"
+ },
+ "list-using-elastic-windows-for-world-wide-web": {
+  "year": 1998,
+  "year_source": "video year"
+ },
+ "list-prop-personal-roving-presence": {
+  "year": 1998,
+  "year_source": "video year"
+ },
+ "list-legowall": {
+  "year": 1998,
+  "year_source": "video year"
+ },
+ "list-arquake-an-outdoor-indoor-augmented-real": {
+  "year": 1998,
+  "year_source": "video year"
+ },
+ "list-padprints-zoomable-web-browser": {
+  "year": 1998,
+  "year_source": "video year"
+ },
+ "list-teddy-a-sketching-interface-for-3d-freef": {
+  "year": 1999,
+  "year_source": "video year"
+ },
+ "list-towards-usable-vr-an-empirical-study-of-": {
+  "year": 1999,
+  "year_source": "video year"
+ },
+ "list-mediablocks-tangible-interfaces-for-onli": {
+  "year": 1999,
+  "year_source": "video year"
+ },
+ "list-flatland-new-dimensions-in-office-whiteb": {
+  "year": 1999,
+  "year_source": "video year"
+ },
+ "list-fluid-links-for-informed-and-incremental": {
+  "year": 1999,
+  "year_source": "video year"
+ },
+ "list-i-land-an-interactive-landscape-for-crea": {
+  "year": 1999,
+  "year_source": "video year"
+ },
+ "list-illuminating-light-a-casual-optics-workb": {
+  "year": 1999,
+  "year_source": "video year"
+ },
+ "list-navigation-methods-for-an-augmented-real": {
+  "year": 2000,
+  "year_source": "video year"
+ },
+ "list-multiple-computer-user-interfaces": {
+  "year": 2000,
+  "year_source": "video year"
+ },
+ "list-private-and-public-spaces-the-use-of-vid": {
+  "year": 2000,
+  "year_source": "video year"
+ },
+ "list-user-interfaces-for-portable-devices": {
+  "year": 2000,
+  "year_source": "video year"
+ },
+ "list-fridge-exploring-intuitive-interaction-s": {
+  "year": 2001,
+  "year_source": "video year"
+ },
+ "list-storykit-tools-for-children-to-build-roo": {
+  "year": 2001,
+  "year_source": "video year"
+ },
+ "list-classroom-collaboration-in-the-design-of": {
+  "year": 2001,
+  "year_source": "video year"
+ },
+ "list-geonotes-social-enhancement-of-physical-": {
+  "year": 2001,
+  "year_source": "video year"
+ },
+ "list-sensetable-a-wireless-object-tracking-pl": {
+  "year": 2001,
+  "year_source": "video year"
+ },
+ "list-creating-principal-3d-curves-with-digita": {
+  "year": 2002,
+  "year_source": "video year"
+ },
+ "list-interaction-in-a-collaborative-augmented": {
+  "year": 2002,
+  "year_source": "video year"
+ },
+ "list-roomware-the-second-generation": {
+  "year": 2002,
+  "year_source": "video year"
+ },
+ "list-hedy-a-gradual-language-for-programming-": {
+  "event_date": "2023-01-26",
+  "year": 2023,
+  "year_source": "Papers We Love session"
+ },
+ "list-how-to-read-a-paper-special": {
+  "event_date": "2022-10-27",
+  "year": 2022,
+  "year_source": "Papers We Love session"
+ },
+ "list-icer-accepted-papers": {
+  "event_date": "2022-08-25",
+  "year": 2022,
+  "year_source": "Papers We Love session"
+ },
+ "list-the-abstraction-transition-taxonomy": {
+  "event_date": "2022-07-28",
+  "year": 2022,
+  "year_source": "Papers We Love session"
+ },
+ "list-an-educator-s-perspective-of-the-tidyver": {
+  "event_date": "2022-06-30",
+  "year": 2022,
+  "year_source": "Papers We Love session"
+ },
+ "list-teaching-programming-in-schools-a-review": {
+  "event_date": "2022-05-26",
+  "year": 2022,
+  "year_source": "Papers We Love session"
+ },
+ "list-teacher-professional-development-around-": {
+  "event_date": "2022-04-28",
+  "year": 2022,
+  "year_source": "Papers We Love session"
+ },
+ "list-first-year-programming-let-all-the-flowe": {
+  "event_date": "2022-03-24",
+  "year": 2022,
+  "year_source": "Papers We Love session"
+ },
+ "list-the-browser-company": {
+  "list_added": "2020-11-29"
+ },
+ "list-makespace": {
+  "list_added": "2023-10-09"
+ },
+ "list-charticulator": {
+  "list_added": "2019-01-25"
+ },
+ "list-code-bubbles": {
+  "list_added": "2020-02-15"
+ },
+ "list-code-canvas": {
+  "list_added": "2020-10-28"
+ },
+ "list-light-table": {
+  "list_added": "2019-01-25",
+  "repo_created": "2012-06-27",
+  "repo_pushed": "2022-06-17",
+  "year": 2012,
+  "year_source": "GitHub repository created"
+ },
+ "list-eve-2": {
+  "list_added": "2019-01-25",
+  "repo_created": "2013-09-10",
+  "repo_pushed": "2018-03-20",
+  "year": 2013,
+  "year_source": "GitHub repository created"
+ },
+ "list-codecrumbs": {
+  "list_added": "2019-02-20",
+  "repo_created": "2018-05-01",
+  "repo_pushed": "2021-09-11",
+  "year": 2018,
+  "year_source": "GitHub repository created"
+ },
+ "list-debugger-canvas": {
+  "list_added": "2019-11-18"
+ },
+ "list-apparatus": {
+  "list_added": "2019-01-25",
+  "repo_created": "2015-09-21",
+  "repo_pushed": "2023-06-30",
+  "year": 2015,
+  "year_source": "GitHub repository created"
+ },
+ "list-recursive-drawing": {
+  "list_added": "2018-09-28"
+ },
+ "list-sketch-n-sketch": {
+  "list_added": "2019-01-25",
+  "repo_created": "2015-04-10",
+  "repo_pushed": "2024-06-02",
+  "year": 2015,
+  "year_source": "GitHub repository created"
+ },
+ "list-vogo": {
+  "list_added": "2019-01-25",
+  "repo_created": "2014-09-12",
+  "repo_pushed": "2022-01-12",
+  "year": 2014,
+  "year_source": "GitHub repository created"
+ },
+ "list-scrimba": {
+  "list_added": "2019-01-25"
+ },
+ "list-vimsical": {
+  "list_added": "2019-01-25"
+ },
+ "list-g9": {
+  "list_added": "2019-01-25",
+  "repo_created": "2016-04-27",
+  "repo_pushed": "2025-06-26",
+  "year": 2016,
+  "year_source": "GitHub repository created"
+ },
+ "list-bespokesynth": {
+  "list_added": "2020-08-18",
+  "repo_created": "2021-09-30",
+  "repo_pushed": "2026-11-30",
+  "year": 2021,
+  "year_source": "GitHub repository created"
+ },
+ "list-orca": {
+  "list_added": "2019-07-23",
+  "repo_created": "2018-02-14",
+  "repo_pushed": "2025-11-16",
+  "year": 2018,
+  "year_source": "GitHub repository created"
+ },
+ "list-carbide": {
+  "list_added": "2019-01-25"
+ },
+ "list-desktop-neo": {
+  "list_added": "2020-11-29"
+ },
+ "list-elementary-os": {
+  "list_added": "2020-11-29"
+ },
+ "list-ideal-os": {
+  "list_added": "2020-02-23",
+  "repo_created": "2017-06-08",
+  "repo_pushed": "2023-01-06",
+  "year": 2017,
+  "year_source": "GitHub repository created"
+ },
+ "list-mercury": {
+  "list_added": "2020-11-29"
+ },
+ "list-project-oberon": {
+  "list_added": "2019-02-17"
+ },
+ "list-unununium": {
+  "list_added": "2021-07-08"
+ },
+ "list-chorus": {
+  "list_added": "2019-01-25"
+ },
+ "list-dynamicland": {
+  "list_added": "2019-01-25",
+  "year": 2014,
+  "year_source": "project start (FoC sheet)"
+ },
+ "list-xol": {
+  "list_added": "2020-12-13",
+  "repo_created": "2016-05-31",
+  "repo_pushed": "2025-09-14",
+  "year": 2016,
+  "year_source": "GitHub repository created"
+ },
+ "list-human-advancement-research-community-har": {
+  "list_added": "2019-02-18"
+ },
+ "list-ipld": {
+  "list_added": "2019-02-18",
+  "repo_created": "2016-10-18",
+  "repo_pushed": "2026-11-02",
+  "year": 2016,
+  "year_source": "GitHub repository created"
+ },
+ "list-quorum": {
+  "list_added": "2019-01-25"
+ },
+ "list-tinyland": {
+  "list_added": "2019-11-18"
+ },
+ "list-unison": {
+  "list_added": "2019-01-25",
+  "repo_created": "2015-05-06",
+  "repo_pushed": "2026-11-29",
+  "year": 2015,
+  "year_source": "GitHub repository created"
+ },
+ "list-valaa": {
+  "list_added": "2019-01-25"
+ },
+ "list-zells": {
+  "list_added": "2019-01-25"
+ },
+ "list-envision": {
+  "list_added": "2019-11-12",
+  "repo_created": "2011-10-26",
+  "repo_pushed": "2022-02-19",
+  "year": 2011,
+  "year_source": "GitHub repository created"
+ },
+ "list-maniposynth": {
+  "list_added": "2022-07-08"
+ },
+ "list-mps": {
+  "list_added": "2019-01-25",
+  "repo_created": "2011-08-15",
+  "repo_pushed": "2026-11-30",
+  "year": 2011,
+  "year_source": "GitHub repository created"
+ },
+ "list-projectured": {
+  "list_added": "2019-01-26",
+  "repo_created": "2013-02-04",
+  "repo_pushed": "2026-07-17",
+  "year": 2013,
+  "year_source": "GitHub repository created"
+ },
+ "list-fructure": {
+  "list_added": "2019-08-12",
+  "repo_created": "2017-01-28",
+  "repo_pushed": "2024-01-27",
+  "year": 2017,
+  "year_source": "GitHub repository created"
+ },
+ "list-syntactor": {
+  "list_added": "2019-01-25",
+  "repo_created": "2017-02-20",
+  "repo_pushed": "2018-06-10",
+  "year": 2017,
+  "year_source": "GitHub repository created"
+ },
+ "list-zinal": {
+  "list_added": "2019-01-25"
+ },
+ "list-cloxp": {
+  "list_added": "2021-09-24",
+  "repo_created": "2015-01-06",
+  "repo_pushed": "2017-11-18",
+  "year": 2015,
+  "year_source": "GitHub repository created"
+ },
+ "list-fizzygum": {
+  "list_added": "2019-01-25"
+ },
+ "list-espalier": {
+  "list_added": "2019-01-25"
+ },
+ "list-gneiss": {
+  "list_added": "2020-01-14"
+ },
+ "list-guesstimate": {
+  "list_added": "2019-01-25",
+  "repo_created": "2015-08-21",
+  "repo_pushed": "2026-11-17",
+  "year": 2015,
+  "year_source": "GitHub repository created"
+ },
+ "list-mesh": {
+  "list_added": "2019-01-25",
+  "repo_created": "2017-03-18",
+  "repo_pushed": "2024-05-29",
+  "year": 2017,
+  "year_source": "GitHub repository created"
+ },
+ "list-microsoft-s-research-for-excel": {
+  "list_added": "2019-01-25"
+ },
+ "list-userland": {
+  "list_added": "2020-08-12",
+  "repo_created": "2017-04-08",
+  "repo_pushed": "2022-07-01",
+  "year": 2017,
+  "year_source": "GitHub repository created"
+ },
+ "list-interstate": {
+  "list_added": "2019-03-06",
+  "repo_created": "2012-07-08",
+  "repo_pushed": "2026-11-29",
+  "year": 2012,
+  "year_source": "GitHub repository created"
+ },
+ "list-sketch-systems": {
+  "list_added": "2019-05-16"
+ },
+ "list-xstate": {
+  "list_added": "2019-01-25",
+  "repo_created": "2015-09-14",
+  "repo_pushed": "2026-11-30",
+  "year": 2015,
+  "year_source": "GitHub repository created"
+ },
+ "list-lobe": {
+  "list_added": "2019-01-25"
+ },
+ "list-noflo": {
+  "list_added": "2019-01-25",
+  "repo_created": "2011-06-06",
+  "repo_pushed": "2026-11-30",
+  "year": 2011,
+  "year_source": "GitHub repository created"
+ },
+ "list-rete-js": {
+  "list_added": "2019-01-25",
+  "repo_created": "2017-02-28",
+  "repo_pushed": "2026-11-29",
+  "year": 2017,
+  "year_source": "GitHub repository created"
+ },
+ "list-skov": {
+  "list_added": "2019-01-25",
+  "repo_created": "2015-10-21",
+  "repo_pushed": "2019-08-31",
+  "year": 2015,
+  "year_source": "GitHub repository created"
+ },
+ "list-viskell": {
+  "list_added": "2019-01-25"
+ },
+ "list-gallery-of-programmer-interfaces": {
+  "list_added": "2019-01-25"
+ },
+ "list-glance-s-related-work": {
+  "list_added": "2019-01-25"
+ },
+ "list-lists-of-projectional-editors-in-reddit-": {
+  "list_added": "2019-01-25"
+ },
+ "list-networked-notebook-catalogue": {
+  "list_added": "2020-05-21",
+  "repo_created": "2020-05-12",
+  "repo_pushed": "2022-08-15",
+  "year": 2020,
+  "year_source": "GitHub repository created"
+ },
+ "list-node-based-visual-programming-interfaces": {
+  "list_added": "2019-01-25"
+ },
+ "list-visual-programming-languages-snapshots": {
+  "list_added": "2019-01-25"
+ },
+ "list-programming-languages-for-enthusiasts": {
+  "list_added": "2021-07-14",
+  "repo_created": "2020-07-13",
+  "repo_pushed": "2025-05-19",
+  "year": 2020,
+  "year_source": "GitHub repository created"
+ },
+ "list-remix-studio": {
+  "year": 2017,
+  "year_source": "project start (FoC sheet)"
+ },
+ "list-foam": {
+  "repo_created": "2021-03-22",
+  "repo_pushed": "2026-11-29",
+  "year": 2011,
+  "year_source": "project start (FoC sheet)"
+ },
+ "list-red": {
+  "repo_created": "2011-03-07",
+  "repo_pushed": "2026-11-29",
+  "year": 2015,
+  "year_source": "project start (FoC sheet)"
+ },
+ "list-jai": {
+  "year": 2014,
+  "year_source": "project start (FoC sheet)"
+ },
+ "list-valos-valaa-open-system": {
+  "year": 2017,
+  "year_source": "project start (FoC sheet)"
+ },
+ "list-curv": {
+  "year": 2016,
+  "year_source": "project start (FoC sheet)"
+ },
+ "list-kayia": {
+  "year": 1997,
+  "year_source": "project start (FoC sheet)"
+ },
+ "list-onex-object-network": {
+  "year": 1985,
+  "year_source": "project start (FoC sheet)"
+ },
+ "list-subtext": {
+  "year": 2005,
+  "year_source": "project start (FoC sheet)"
+ },
+ "list-objective-s": {
+  "year": 2005,
+  "year_source": "project start (FoC sheet)"
+ },
+ "list-infusion": {
+  "repo_created": "2011-02-01",
+  "repo_pushed": "2025-01-15",
+  "year": 2008,
+  "year_source": "project start (FoC sheet)"
+ },
+ "list-ultorg": {
+  "year": 2008,
+  "year_source": "project start (FoC sheet)"
+ },
+ "list-parasail": {
+  "year": 2009,
+  "year_source": "project start (FoC sheet)"
+ },
+ "list-les": {
+  "repo_created": "2014-03-08",
+  "repo_pushed": "2026-11-18",
+  "year": 2012,
+  "year_source": "project start (FoC sheet)"
+ },
+ "list-hilltop": {
+  "year": 2014,
+  "year_source": "project start (FoC sheet)"
+ },
+ "list-ceptre": {
+  "repo_created": "2012-11-14",
+  "repo_pushed": "2024-08-25",
+  "year": 2014,
+  "year_source": "project start (FoC sheet)"
+ },
+ "list-lynxtool": {
+  "year": 2019,
+  "year_source": "project start (FoC sheet)"
+ },
+ "list-eve-3": {
+  "year": 2016,
+  "year_source": "project start (FoC sheet)"
+ },
+ "list-restructor": {
+  "repo_created": "2017-06-09",
+  "repo_pushed": "2017-06-10",
+  "year": 2015,
+  "year_source": "project start (FoC sheet)"
+ },
+ "list-aardappel": {
+  "repo_created": "2017-05-29",
+  "repo_pushed": "2017-05-29",
+  "year": 2016,
+  "year_source": "project start (FoC sheet)"
+ },
+ "list-antimony": {
+  "list_added": "2019-06-12"
+ },
+ "list-aseba": {
+  "list_added": "2019-06-12",
+  "repo_created": "2011-08-11",
+  "repo_pushed": "2024-09-10",
+  "year": 2011,
+  "year_source": "GitHub repository created"
+ },
+ "list-befunge": {
+  "list_added": "2019-06-12"
+ },
+ "list-blender": {
+  "list_added": "2019-06-12"
+ },
+ "list-blockly": {
+  "list_added": "2019-06-12"
+ },
+ "list-blueprint": {
+  "list_added": "2019-06-12"
+ },
+ "list-cables": {
+  "list_added": "2019-07-23"
+ },
+ "list-chain": {
+  "list_added": "2019-06-12",
+  "repo_created": "2016-04-29",
+  "repo_pushed": "2018-11-28",
+  "year": 2016,
+  "year_source": "GitHub repository created"
+ },
+ "list-cinema-4d-xpresso": {
+  "list_added": "2019-06-12"
+ },
+ "list-deepui": {
+  "list_added": "2020-07-22"
+ },
+ "list-drakon": {
+  "list_added": "2019-07-23"
+ },
+ "list-eternal": {
+  "list_added": "2019-10-17",
+  "repo_created": "2019-01-17",
+  "repo_pushed": "2025-08-04",
+  "year": 2019,
+  "year_source": "GitHub repository created"
+ },
+ "list-fabric": {
+  "list_added": "2025-11-12",
+  "repo_created": "2025-04-28",
+  "repo_pushed": "2026-11-11",
+  "year": 2025,
+  "year_source": "GitHub repository created"
+ },
+ "list-fabrik": {
+  "list_added": "2019-07-27"
+ },
+ "list-full-metal-jacket": {
+  "list_added": "2019-07-27"
+ },
+ "list-fusion": {
+  "list_added": "2020-08-23"
+ },
+ "list-genesis": {
+  "list_added": "2019-06-12",
+  "repo_created": "2017-01-24",
+  "repo_pushed": "2026-09-15",
+  "year": 2017,
+  "year_source": "GitHub repository created"
+ },
+ "list-github-actions": {
+  "list_added": "2019-06-12"
+ },
+ "list-grasshopper": {
+  "list_added": "2019-06-12"
+ },
+ "list-hopscotch": {
+  "list_added": "2019-02-02"
+ },
+ "list-houdini": {
+  "list_added": "2019-07-17"
+ },
+ "list-ifttt": {
+  "list_added": "2019-06-12"
+ },
+ "list-imogen": {
+  "list_added": "2020-08-23",
+  "repo_created": "2018-08-26",
+  "repo_pushed": "2020-06-27",
+  "year": 2018,
+  "year_source": "GitHub repository created"
+ },
+ "list-joy-js": {
+  "list_added": "2019-06-12"
+ },
+ "list-kyma": {
+  "list_added": "2023-09-27"
+ },
+ "list-lire": {
+  "list_added": "2019-06-12",
+  "repo_created": "2016-08-22",
+  "repo_pushed": "2019-11-06",
+  "year": 2016,
+  "year_source": "GitHub repository created"
+ },
+ "list-litegraph-js": {
+  "list_added": "2019-06-12",
+  "repo_created": "2013-09-26",
+  "repo_pushed": "2024-08-01",
+  "year": 2013,
+  "year_source": "GitHub repository created"
+ },
+ "list-lynx": {
+  "list_added": "2019-07-25"
+ },
+ "list-material-maker": {
+  "list_added": "2021-03-09"
+ },
+ "list-max-msp": {
+  "list_added": "2019-06-12"
+ },
+ "list-natron": {
+  "list_added": "2020-08-23",
+  "repo_created": "2018-01-10",
+  "repo_pushed": "2026-11-30",
+  "year": 2018,
+  "year_source": "GitHub repository created"
+ },
+ "list-netron": {
+  "list_added": "2019-07-23",
+  "repo_created": "2010-12-26",
+  "repo_pushed": "2026-11-30",
+  "year": 2010,
+  "year_source": "GitHub repository created"
+ },
+ "list-node-red": {
+  "list_added": "2019-06-12"
+ },
+ "list-nodebox": {
+  "list_added": "2019-06-12"
+ },
+ "list-noodles": {
+  "list_added": "2019-07-27"
+ },
+ "list-nuke": {
+  "list_added": "2020-08-23"
+ },
+ "list-openponk": {
+  "list_added": "2019-06-12"
+ },
+ "list-ossia-score": {
+  "list_added": "2022-11-16",
+  "repo_created": "2013-10-15",
+  "repo_pushed": "2026-11-30",
+  "year": 2013,
+  "year_source": "GitHub repository created"
+ },
+ "list-origami": {
+  "list_added": "2019-06-12"
+ },
+ "list-patternodes": {
+  "list_added": "2019-06-12"
+ },
+ "list-piet": {
+  "list_added": "2019-06-12"
+ },
+ "list-praxislive": {
+  "list_added": "2019-06-12"
+ },
+ "list-pure-data": {
+  "list_added": "2019-06-12"
+ },
+ "list-quartz-composer": {
+  "list_added": "2019-06-12"
+ },
+ "list-reaktor": {
+  "list_added": "2023-09-27"
+ },
+ "list-retrobatch": {
+  "list_added": "2019-06-12"
+ },
+ "list-riven": {
+  "list_added": "2019-07-23"
+ },
+ "list-scheme-bricks": {
+  "list_added": "2019-07-28"
+ },
+ "list-scratch": {
+  "list_added": "2019-07-28"
+ },
+ "list-shadershop": {
+  "list_added": "2019-07-28"
+ },
+ "list-sketchpad": {
+  "list_added": "2019-07-28"
+ },
+ "list-snap": {
+  "list_added": "2019-06-12"
+ },
+ "list-softimage-ice": {
+  "list_added": "2019-06-12"
+ },
+ "list-substance-designer": {
+  "list_added": "2020-08-23"
+ },
+ "list-swift-vpl": {
+  "list_added": "2019-07-28",
+  "repo_created": "2018-04-01",
+  "repo_pushed": "2026-03-11",
+  "year": 2018,
+  "year_source": "GitHub repository created"
+ },
+ "list-thinglab": {
+  "list_added": "2026-01-28"
+ },
+ "list-texturelab": {
+  "list_added": "2020-08-23",
+  "repo_created": "2019-06-26",
+  "repo_pushed": "2026-10-28",
+  "year": 2019,
+  "year_source": "GitHub repository created"
+ },
+ "list-tombstone-engine": {
+  "list_added": "2019-06-12"
+ },
+ "list-touchdesigner": {
+  "list_added": "2019-06-12"
+ },
+ "list-uav-toolkit": {
+  "list_added": "2019-07-28"
+ },
+ "list-unity-visual-effect-graph": {
+  "list_added": "2019-07-23"
+ },
+ "list-vcv-rack": {
+  "list_added": "2023-09-27"
+ },
+ "list-viewpoint": {
+  "list_added": "2019-12-24"
+ },
+ "list-vizor-patches": {
+  "list_added": "2019-07-23"
+ },
+ "list-vuo": {
+  "list_added": "2019-06-12"
+ },
+ "list-vvvv": {
+  "list_added": "2019-06-12"
+ },
+ "list-xod": {
+  "list_added": "2019-06-12"
+ },
+ "list-factorio": {
+  "list_added": "2019-07-03"
+ },
+ "list-generominos": {
+  "list_added": "2019-07-03"
+ },
+ "list-let-s-play-ancient-greek-geometry": {
+  "list_added": "2019-07-03"
+ },
+ "list-mini-metro": {
+  "list_added": "2019-02-04"
+ },
+ "list-northst-r": {
+  "list_added": "2019-07-03"
+ },
+ "list-reactable": {
+  "list_added": "2019-07-03"
+ },
+ "list-spacechem": {
+  "list_added": "2019-07-03"
+ },
+ "list-authoring-environments-com-collection": {
+  "list_added": "2019-11-19"
+ },
+ "list-blueprints-from-hell": {
+  "list_added": "2019-06-12"
+ },
+ "list-data-authoring-environments": {
+  "list_added": "2019-11-04"
+ },
+ "list-malleable-systems-catalog": {
+  "list_added": "2025-06-17"
+ },
+ "list-models-of-interaction": {
+  "list_added": "2021-03-10",
+  "repo_created": "2020-11-12",
+  "repo_pushed": "2022-01-16",
+  "year": 2020,
+  "year_source": "GitHub repository created"
+ },
+ "list-scripts-of-another-dimension": {
+  "list_added": "2019-11-04"
+ },
+ "list-esolangs": {
+  "list_added": "2019-06-12"
+ },
+ "list-gradual-typing-bibliography": {
+  "list_added": "2019-02-02"
+ },
+ "list-r-nosyntax": {
+  "list_added": "2019-02-02"
+ },
+ "list-notation-and-thought": {
+  "list_added": "2019-02-02",
+  "repo_created": "2016-07-22",
+  "repo_pushed": "2020-12-11",
+  "year": 2016,
+  "year_source": "GitHub repository created"
+ },
+ "list-why-visual-programming-doesn-t-suck": {
+  "list_added": "2025-06-27"
+ },
+ "list-inventing-on-principle": {
+  "list_added": "2019-02-03"
+ },
+ "list-drawing-dynamic-visualizations": {
+  "list_added": "2019-02-03"
+ },
+ "list-stop-drawing-dead-fish": {
+  "list_added": "2019-02-03"
+ },
+ "list-learnable-programming": {
+  "list_added": "2019-02-03"
+ },
+ "list-lowering-the-barriers-to-programming-a-s": {
+  "list_added": "2019-06-12"
+ },
+ "list-whoa-pictures-a-visual-history-of-visual": {
+  "list_added": "2018-08-22"
+ },
+ "list-the-visual-raccoon-blog": {
+  "list_added": "2019-12-24"
+ },
+ "list-a-visual-agent-for-group-graphics-youtub": {
+  "list_added": "2019-12-24"
+ },
+ "list-researchgate-profile": {
+  "list_added": "2019-12-24"
+ },
+ "list-visual-grammars-for-visual-languages": {
+  "list_added": "2019-12-24"
+ },
+ "list-the-performing-graphics-company": {
+  "list_added": "2019-12-24"
+ },
+ "list-illiterate-programming": {
+  "list_added": "2019-02-02"
+ },
+ "list-rethinking-visual-programming-with-go": {
+  "list_added": "2019-10-24"
+ },
+ "list-programming-with-comics": {
+  "list_added": "2018-04-29"
+ },
+ "list-evolving-the-visual-programming-environm": {
+  "list_added": "2019-06-12"
+ },
+ "list-working-notes-on-chalktalk": {
+  "list_added": "2018-04-22"
+ },
+ "list-aesthetic-programming": {
+  "list_added": "2019-02-02"
+ },
+ "list-a-live-programming-experience": {
+  "list_added": "2019-06-17"
+ },
+ "list-the-future-of-programming-will-be-live": {
+  "list_added": "2018-04-22"
+ },
+ "list-beyond-frp-physics-inspired-programming-": {
+  "list_added": "2018-04-22"
+ },
+ "list-coding-at-the-speed-of-touch": {
+  "list_added": "2021-09-20"
+ },
+ "list-a-visual-perception-account-of-programmi": {
+  "list_added": "2018-04-22"
+ },
+ "list-unifying-textual-and-visual-a-theoretica": {
+  "list_added": "2018-04-22"
+ },
+ "list-a-visual-history-of-eve-2014-2018": {
+  "list_added": "2018-04-29"
+ },
+ "list-types-are-shapes-a-graphical-programming": {
+  "list_added": "2018-04-29"
+ },
+ "list-alternative-programming-interfaces-for-a": {
+  "list_added": "2018-04-22"
+ }
+}

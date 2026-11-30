@@ -194,6 +194,25 @@ Ideas are assigned with keyword rules from each list's own sections and tags, so
 than those of the Slack projects. The Scatter view only shows Slack projects, because its axes
 describe Slack activity.
 
+**Dates.** List items are often much older than the Slack posts (2018–2026). Each gets a
+"made in" `year` only from a real project date, with `year_source` saying which:
+
+| Source | Items | Years |
+|---|---|---|
+| video year (Classic HCI demos) | 111 | 1983–2002 |
+| GitHub repository created | 45 | 2010–2025 |
+| project start (FoC sheet) | 21 | 1985–2019 |
+| Papers We Love session | 8 | 2022–2023 |
+| no project date known | 151 | – |
+
+Of the 185 dated items, 164 are from before 2018 (1980s: 40, 1990s: 61, 2000s: 17). The date an
+entry was *added to a list* (`list_added`, from the list's git history) is kept separately and is
+not used as a project year: most Codex entries were added in one 2019 commit, and e.g. ThingLab
+(1979) was added in 2026. `repo_created` / `repo_pushed` and `event_date` are kept as well.
+In the map: the Table's **Date** column and the cards show the year (hover for its source), the
+side panel lists all known dates, the search has an **Era** filter (`?era=1980s`), and the Scatter
+has a **year (incl. lists)** axis.
+
 The [Future of Coding Curius library](https://curius.app/join/future-of-coding) is not included:
 its links are only visible to members.
 
@@ -219,6 +238,7 @@ exactly.
 | 7b. Slack uploads | `python3 scripts/slack_files.py` then `python3 scripts/check_remote_media.py` | search.futureofcoding.org history → `slack_files.json`, `remote_media_status.json` |
 | 7c. Slack videos | `python3 scripts/slack_videos.py` (no network: reads the cached history) | `slack_history/` → `slack_videos.json` |
 | 7d. Curated lists | `python3 scripts/import_lists.py` (reads the saved copies in `data/work/lists/`) | → `list_items.json`, `list_matches.json`, `list_duplicates.txt` |
+| 7e. List dates | `python3 scripts/list_dates.py` (GitHub API: repo dates + git blame of the lists) | → `list_dates.json` |
 | 8. **Build dataset** | `npm run data` (= `python3 scripts/build_dataset.py`) | everything above → `public/data/projects.json`, avatars |
 
 The hand-curated inputs are:

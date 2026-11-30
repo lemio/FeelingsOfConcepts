@@ -4,8 +4,9 @@ import { store, col, themeLabel } from './data.js';
 import { state, filtersChanged } from './state.js';
 import { esc, hl } from './util.js';
 import { isLoved } from './loves.js';
+import { projEra } from './data.js';
 
-export const TOKEN_LABEL = { loved: '', source: 'Source', list: 'List', theme: 'Theme', idea: 'Idea', aud: 'Audience', person: 'Person', text: 'Text' };
+export const TOKEN_LABEL = { loved: '', source: 'Source', list: 'List', era: 'Era', theme: 'Theme', idea: 'Idea', aud: 'Audience', person: 'Person', text: 'Text' };
 
 export const MEDIA_OPTIONS = [
   ['', 'All media'],
@@ -33,6 +34,7 @@ function tokenMatch(p, t) {
     case 'text': return textHit(p, t.value.toLowerCase()) > 0;
     case 'loved': return isLoved(p.id);
     case 'source': return (p.kind || 'slack') === t.value;
+    case 'era': return projEra(p) === t.value;
     case 'list': return (p.lists || []).some(l => l.list === t.value);
   }
   return true;

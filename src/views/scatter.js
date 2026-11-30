@@ -11,8 +11,8 @@ import { selectProject } from '../panel.js';
 const COUNT_TICKS = [0, 1, 2, 5, 10, 20, 50, 100, 200, 500, 1000];
 const CELL_LINES = [1.5, 2.5, 3.5, 4.5];
 
-function scaleFor(f, range) {
-  const v = store.D.projects.map(f.get);
+function scaleFor(f, range, pool) {
+  const v = pool.map(f.get);
   if (f.type === 'ord') return d3.scaleLinear([0.5, 5.5], range);
   if (f.type === 'time') return d3.scaleUtc(d3.extent(v), range).nice();
   return d3.scaleSymlog([0, d3.max(v)], range).constant(1).nice();
@@ -29,7 +29,10 @@ export function renderScatter(ctx) {
   const g = ctx.svg.append('g');
   const FIELDS = scatterFields();
   const fx = FIELDS[state.ax], fy = FIELDS[state.ay];
-  const x = scaleFor(fx, [m.l, W - m.r]), y = scaleFor(fy, [H - m.b, m.t]);
+  // List items only appear when neither axis is Slack-only (comments, posts, ratings, Slack dates).
+  const slackOnly = fx.slackOnly || fy.slackOnly;
+  const pool = store.D.projects.filter(p => (!slackOnly || !isReference(p)) && fx.get(p) != null && fy.get(p) != null);
+  const x = scaleFor(fx, [m.l, W - m.r], pool), y = scaleFor(fy, [H - m.b, m.t], pool);
 
   // grid + axes
   const gl = g.append('g').attr('class', 'grid');
@@ -45,8 +48,7 @@ export function renderScatter(ctx) {
   g.append('text').attr('class', 'axis-title').attr('transform', `translate(16,${(H - m.b + m.t) / 2}) rotate(-90)`)
     .attr('text-anchor', 'middle').text(fy.desc);
 
-  // Only Slack projects: the axes (dates, comments, posts, ratings) describe Slack activity.
-  const nodes = store.D.projects.filter(p => !isReference(p) && fx.get(p) != null && fy.get(p) != null)
+  const nodes = pool
     .map(p => ({ p, tx: x(fx.get(p)), ty: y(fy.get(p)), r: 4.5 }));
   nodes.forEach(n => { n.x = n.tx + Math.random() * 4; n.y = n.ty + Math.random() * 4; });
   const byId = new Map(nodes.map(n => [n.p.id, n]));

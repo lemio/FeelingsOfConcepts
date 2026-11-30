@@ -184,6 +184,7 @@ import re as _re
 LSRC=json.load(open('list_sources.json')) if os.path.exists('list_sources.json') else {}
 LMATCH=json.load(open('list_matches.json')) if os.path.exists('list_matches.json') else {}
 LITEMS=json.load(open('list_items.json')) if os.path.exists('list_items.json') else []
+LDATES=json.load(open('list_dates.json')) if os.path.exists('list_dates.json') else {}
 def _lists(ls):
     seen, out = set(), []
     for l in ls:
@@ -209,7 +210,10 @@ for it in LITEMS:
         image_source=it.get('url') if itype else None, wayback_timestamp=None,
         wayback_url=(f"https://web.archive.org/web/2026/{url}" if url else None), wayback_video=None,
         link_status=None, audience=it['audience'], ideas=it['ideas'], theme=I2T[it['ideas'][0]],
-        ratings=None, year=it.get('year'), first_date=None, last_date=None, comments=0,
+        ratings=None, year=LDATES.get(it['id'],{}).get('year'), year_source=LDATES.get(it['id'],{}).get('year_source'),
+        list_added=LDATES.get(it['id'],{}).get('list_added'), repo_created=LDATES.get(it['id'],{}).get('repo_created'),
+        repo_pushed=LDATES.get(it['id'],{}).get('repo_pushed'), event_date=LDATES.get(it['id'],{}).get('event_date'),
+        first_date=None, last_date=None, comments=0,
         posts=[], slack_videos=[], tags=it.get('tags', []), item_kind=it.get('kind'),
         lists=_lists(it['lists'])))
 

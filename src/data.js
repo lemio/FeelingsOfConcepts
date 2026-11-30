@@ -31,8 +31,20 @@ export function initData(D) {
 /** CSS colour for a theme id (categorical palette slot). */
 export const col = id => `var(--s${store.TI[id] + 1})`;
 
-/** Year shown for a project: first Slack post, or the year given by a curated list. */
+/** Year a project was made/shared: its first Slack post, or for list items the "made in" year
+ *  (video year, project start, repo created, session date). '' when unknown. */
 export const projYear = p => (p.first_date ? p.first_date.slice(0, 4) : p.year ? String(p.year) : '');
+
+/** Short date label + explanation, e.g. ["1987", "video year"] or ["listed 2019", "…"]. */
+export function projDate(p) {
+  if (p.first_date) return [p.first_date.slice(0, 4), 'first shared on Slack ' + p.first_date];
+  if (p.year) return [String(p.year), p.year_source || ''];
+  if (p.list_added) return [`listed ${p.list_added.slice(0, 4)}`, `no project date known; added to the list on ${p.list_added}`];
+  return ['', ''];
+}
+
+/** Decade for the era filter, e.g. "1980s" (from projYear). */
+export const projEra = p => (projYear(p) ? `${projYear(p).slice(0, 3)}0s` : '');
 
 /** A Slack project (shared in #share-your-work) or a reference from a curated list. */
 export const isReference = p => p.kind === 'reference';

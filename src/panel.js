@@ -1,6 +1,18 @@
 // Side panel: project and person details.
 import * as d3 from 'd3';
 import { store, col, themeLabel, related, projYear, isReference } from './data.js';
+
+/** Every known date of a list item, with where it comes from. */
+function datesBlock(p) {
+  if (!isReference(p)) return '';
+  const rows = [];
+  if (p.year) rows.push(`<b>${p.year}</b> · ${esc(p.year_source || '')}`);
+  else rows.push('No project date known');
+  if (p.event_date) rows.push(`Papers We Love session · ${p.event_date}`);
+  if (p.repo_created) rows.push(`GitHub repository · created ${p.repo_created}${p.repo_pushed ? `, last update ${p.repo_pushed}` : ''}`);
+  if (p.list_added) rows.push(`Added to the list · ${p.list_added}`);
+  return `<h3>Dates</h3><div class="dates">${rows.map(r => `<div>${r}</div>`).join('')}</div>`;
+}
 import { state } from './state.js';
 import { addToken, textQueries } from './filters.js';
 import { esc, reEsc, extLink, asset, projectVisual } from './util.js';
@@ -147,6 +159,7 @@ export function selectProject(p) {
     ${isReference(p)
       ? `<p class="meta">${esc([p.item_kind && p.item_kind !== 'project' ? p.item_kind : 'Not shared in #share-your-work', p.year].filter(Boolean).join(' · '))}</p>`
       : `<h3>What was posted on Slack (${p.posts.length})</h3>${p.posts.map(slackPost).join('')}`}
+    ${datesBlock(p)}
     ${listedIn(p)}
     <h3>Ideas</h3><div class="tags">${p.ideas.map(ideaTag).join('')}</div>
     <h3>Audience / context</h3><div class="tags">${p.audience.map(audTag).join('')}</div>

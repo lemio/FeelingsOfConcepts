@@ -1,6 +1,6 @@
 // Cards: image, title, people, description; comment count in a badge.
 import * as d3 from 'd3';
-import { store, col, themeLabel, projYear, isReference } from '../data.js';
+import { store, col, themeLabel, projDate, isReference } from '../data.js';
 import { state } from '../state.js';
 import { projMatch, textQueries, snippet } from '../filters.js';
 import { esc, projectVisual } from '../util.js';
@@ -19,7 +19,7 @@ function cardHtml(p) {
     <div class="cbody">
       <div class="ctheme"><span class="dot" style="background:${col(p.theme)}"></span>${esc(themeLabel(p.theme))}</div>
       <h4>${esc(p.name)}</h4>
-      <div class="cby">${esc([p.people.slice(0, 3).join(', '), projYear(p)].filter(Boolean).join(' · '))}</div>
+      <div class="cby">${esc(p.people.slice(0, 3).join(', '))}${p.people.length ? ' · ' : ''}<span title="${esc(projDate(p)[1])}">${esc(projDate(p)[0])}</span></div>
       ${isReference(p) ? `<div class="cfrom">From ${esc(p.lists.map(l => l.name).join(', '))}</div>` : ''}
       <p>${esc(p.description)}</p>
       ${sn ? `<div class="hit">In post: ${sn}</div>` : ''}

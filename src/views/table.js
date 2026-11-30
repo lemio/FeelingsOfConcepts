@@ -1,6 +1,6 @@
 // Table: sortable list. Ratings are left out on purpose: they are judgements, not data.
 import * as d3 from 'd3';
-import { store, col, themeLabel, projThemes, projYear } from '../data.js';
+import { store, col, themeLabel, projThemes, projDate } from '../data.js';
 import { projMatch, addToken, textQueries } from '../filters.js';
 import { esc } from '../util.js';
 import { selectProject } from '../panel.js';
@@ -14,7 +14,7 @@ const COLS = [
   ['name', 'Project', false],
   ['people', 'People', false],
   ['themes', 'Themes', false],
-  ['first_date', 'First shared', true],
+  ['first_date', 'Date', true],
   ['posts', 'Posts', true],
   ['comments', 'Comments', true],
 ];
@@ -23,7 +23,7 @@ const rowHtml = p =>
   `<td class="lovecell">${loveButton(p.id)}</td><td class="pname">${esc(p.name)}</td><td>${esc(p.people.join(', '))}</td>` +
   `<td><div class="tchips">${projThemes(p).map(id =>
     `<span class="tchip" data-theme="${id}" title="Filter on this theme"><span class="dot" style="background:${col(id)}"></span>${esc(themeLabel(id))}</span>`).join('')}</div></td>` +
-  `<td class="num date">${p.first_date || projYear(p) || '—'}</td><td class="num">${p.posts.length}</td><td class="num">${p.comments}</td>`;
+  `<td class="num date${p.first_date || p.year ? '' : ' muted'}" title="${esc(projDate(p)[1])}">${esc(p.first_date || projDate(p)[0] || '—')}</td><td class="num">${p.posts.length}</td><td class="num">${p.comments}</td>`;
 
 export function renderTable() {
   const rows = store.D.projects.filter(p => projMatch(p)).sort(compareProjects);
